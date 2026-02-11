@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Billabong Pro Pipeline",
+    "shortCode": "PIPE",
+    "country": "HAW",
+    "startDate": "Jan 29 2023",
+    "endDate": "Feb 9 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "Hurley Pro Sunset Beach",
+    "shortCode": "SUNS",
+    "country": "HAW",
+    "startDate": "Feb 12 2023",
+    "endDate": "Feb 23 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "MEO Rip Curl Pro Portugal",
+    "shortCode": "PORT",
+    "country": "POR",
+    "startDate": "Mar 8 2023",
+    "endDate": "Mar 16 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "Rip Curl Pro Bells Beach",
+    "shortCode": "BELL",
+    "country": "AUS",
+    "startDate": "Apr 4 2023",
+    "endDate": "Apr 14 2023",
+
+    "status": "Not started"
+  },
+  {
+    "name": "Margaret River Pro",
+    "shortCode": "MARG",
+    "country": "AUS",
+    "startDate": "Apr 20 2023",
+    "endDate": "Apr 30 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "Surf Ranch Pro",
+    "shortCode": "KWAV",
+    "country": "USA",
+
+    "startDate": "May 27 2023",
+    "endDate": "May 28 2023",
+
+    "status": "Not started"
+  },
+  {
+    "name": "Surf City El Salvador Pro",
+    "shortCode": "SALV",
+    "country": "SLV",
+    "startDate": "Jun 9 2023",
+    "endDate": "Jun 18 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "Vivo Rio Pro",
+    "shortCode": "RIO",
+    "country": "BRA",
+    "startDate": "Jun 23 2023",
+    "endDate": "Jul 1 2023",
+
+    "status": "Not started"
+  },
+  {
+    "name": "Corona Open Jbay",
+    "shortCode": "JBAY",
+    "country": "ZAF",
+    "startDate": "Jul 13 2023",
+    "endDate": "Jul 22 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "SHISHEIDO Tahiti Pro",
+    "shortCode": "TEAH",
+    "country": "THT",
+    "startDate": "Aug 11 2023",
+    "endDate": "Aug 20 2023",
+    "status": "Not started"
+  },
+  {
+    "name": "Rip Curl WSL Finals",
+    "shortCode": "TRES",
+    "country": "USA",
+    "Event Window": "Sep 7 - 15",
+    "startDate": "Sep 7 2023",
+    "endDate": "Sep 15 2023",
+    "status": "Not started"
+  }
+]

@@ -1,0 +1,701 @@
+[
+ {
+   "firstName": "Alyssa Spencer",
+   "gender": "F",
+   "wildcard":true,
+   "tricode": "ASP",
+   "country": "HAW",
+   "stance":"Regular",
+   "status":"Active",
+   "injured":false
+ },
+ {
+  
+   "firstName": "Bettylou Sakura Johnson",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "BSJ",
+   "country": "HAW","stance":"Regular",
+   "status":"Active","injured":false
+ },
+ {
+   "firstName": "Brisa Hennessy",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "BHE",
+   "country": "CRC",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Caitlin Simmers",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "CSI",
+   "country": "USA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Carissa Moore",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "CMO",
+   "country": "HAW","stance":"Regular",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Caroline Marks",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "CMA",
+   "country": "USA",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Courtney Conlogue",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "CCO",
+   "country": "USA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Gabriela Bryan",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "GBR",
+   "country": "HAW","stance":"Regular",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Isabella Nichols",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "INI",
+   "country": "AUS",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Lakey Peterson",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "LPE",
+   "country": "USA",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Luana Silva",
+   "gender": "F",
+   "wildcard":true,
+   "tricode": "LSI",
+   "country": "BRA",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Macy Callaghan",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "MCA",
+   "country": "AUS",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Moana Jones Wong",
+   "gender": "F",
+   "wildcard":true,
+   "tricode": "MJW",
+   "country": "HAW","stance":"Regular",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Molly Picklum",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "MPI",
+   "country": "AUS",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Sally Fitzgibbons",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "SFI",
+   "country": "AUS",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Stephanie Gilmore",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "SGI",
+   "country": "AUS",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Tatiana Weston-Webb",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "TWW",
+   "country": "BRA",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Teresa Bonvalot",
+   "gender": "F",
+   "wildcard":true,
+   "tricode": "TBO",
+   "country": "PORT",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Tyler Wright",
+   "gender": "F",
+   "wildcard":false,
+   "tricode": "TWR",
+   "country": "AUS",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Zoe McDougall",
+   "gender": "F",
+   "wildcard":true,
+   "tricode": "ZMC",
+   "country": "HAW","stance":"Regular",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Barron Mamiya",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "BMA",
+   "country": "HAW","stance":"Regular",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Caio Ibelli",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "CIB",
+   "country": "BRA",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Callum Robson",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "CRO",
+   "country": "AUS",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Carlos Munoz",
+   "gender": "M",
+   "wildcard":true,
+   "tricode": "CMU",
+   "country": "CRC",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Connor O’Leary",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "COL",
+   "country": "JAP",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Eli Hanneman",
+   "gender": "M",
+   "wildcard":true,
+   "tricode": "EHA",
+   "country": "HAW","stance":"Regular",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Ethan Ewing",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "EEW",
+   "country": "AUS",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Ezekiel Lau",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "ELA",
+   "country": "HAW","stance":"Regular",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Filipe Toledo",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "FTO",
+   "country": "BRA",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Gabriel Medina",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "GME",
+   "country": "BRA",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Griffin Colapinto",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "GCO",
+   "country": "USA",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Ian Gentil",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "IGE",
+   "country": "HAW","stance":"Regular",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Imaikalani Devault",
+   "gender": "M",
+   "wildcard":true,
+   "tricode": "IDE",
+   "country": "HAW","stance":"Regular",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Italo Ferreira",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "IFE",
+   "country": "BRA",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Jack Robinson",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JRO",
+   "country": "AUS",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Jackson Baker",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JBA",
+   "country": "AUS",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Jadson Andre",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JAN",
+   "country": "BRA",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Jake Marshall",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JMA",
+   "country": "USA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Joao Chianca",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JCH",
+   "country": "BRA",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "John Florence",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JJF",
+   "country": "HAW","stance":"Regular",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Jordy Smith",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "JSM",
+   "country": "ZAF",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Josh Moniz",
+   "gender": "M",
+   "wildcard":true,
+   "tricode": "JMO",
+   "country": "HAW","stance":"Regular",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Kai Lenny",
+   "gender": "M",
+   "wildcard":true,
+   "tricode": "KLE",
+   "country": "HAW","stance":"Regular",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Kanoa Igarashi",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "KIG",
+   "country": "JAP",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Keanu Asing",
+   "gender": "M",
+   "wildcard":true,
+   "tricode": "KAS",
+   "country": "HAW","stance":"Regular",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Kelly Slater",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "KSL",
+   "country": "USA",
+   "status":"Active","injured":false
+   
+ },
+ {
+   "firstName": "Kolohe Andino",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "KAN",
+   "country": "USA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Leonardo Fioravanti",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "LFI",
+   "country": "ITA",
+   
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Liam O’Brien",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "LOB",
+   "country": "AUS",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Matthew Mcgillivray",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "MMC",
+   "country": "ZAF",
+   
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Maxime Huscenot",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "MHU",
+   "country": "FRA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Michael Rodrigues",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "MRO",
+   "country": "BRA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Miguel Pupo",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "MPU",
+   "country": "BRA",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Nat Young",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "NYO",
+   "country": "USA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Rio Waida",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "RWA",
+   "country": "IND",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Ryan Callinan",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "RCA",
+   "country": "AUS",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Samuel Pupo",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "SPU",
+   "country": "BRA",
+  
+   
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Seth Moniz",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "SMO",
+   "country": "HAW","stance":"Regular",
+  
+  
+   "status":"Active","injured":false
+   
+ },
+ {
+  
+   "firstName": "Yago Dora",
+   "gender": "M",
+   "wildcard":false,
+   "tricode": "YDO",
+   "country": "BRA",
+  
+   
+   "status":"Active","injured":false
+   
+ }
+]

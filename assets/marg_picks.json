@@ -1,0 +1,1010 @@
+[
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Samuel Pupo"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Jordy Smith"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Leonardo Fioravanti"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Joao Chianca"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Ezekiel Lau"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Jacob Willcox"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Courtney Conlogue"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Caitlin Simmers"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Adam",
+      "lastname": "Stork",
+      "pick": "Caroline Marks"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Ryan Callinan"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Caio Ibelli"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "John Florence"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Yago Dora"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Leonardo Fioravanti"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Connor O’Leary"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Carissa Moore"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Gabriela Bryan"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Adrian",
+      "lastname": "Pauly",
+      "pick": "Caitlin Simmers"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "John Florence"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Italo Ferreira"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Ian Gentil"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Michael Rodrigues"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Connor O’Leary"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Bettylou Sakura Johnson"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Molly Picklum"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Andres",
+      "lastname": "Garcia",
+      "pick": "Tyler Wright"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Filipe Toledo"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Jack Thomas - MARG WC"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Caio Ibelli"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Connor O’Leary"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Jarvis Earle - MARG WC"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Stephanie Gilmore"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Johanne Defay"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Colin",
+      "lastname": "Murtagh",
+      "pick": "Brisa Hennessy"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Carlos Munoz"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "John Florence"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Jordy Smith"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Jerome Forrest"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Tyler Wright"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Brisa Hennessy"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Ernesto",
+      "lastname": "Campabadal",
+      "pick": "Johanne Defay"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Jordy Smith"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Kelly Slater"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Barron Mamiya"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Nat Young"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Jake Marshall"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Lakey Peterson"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Courtney Conlogue"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Federico",
+      "lastname": "Rodriguez",
+      "pick": "Tyler Wright"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Samuel Pupo"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Ezekiel Lau"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Nat Young"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Jake Marshall"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Jordy Smith"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Isabella Nichols"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Brisa Hennessy"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Ignacio",
+      "lastname": "Campabadal",
+      "pick": "Bettylou Sakura Johnson"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Italo Ferreira"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Ethan Ewing"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Kelly Slater"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Joao Chianca"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Callum Robson"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Ezekiel Lau"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Bettylou Sakura Johnson"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Tatiana Weston-Webb"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Jeff",
+      "lastname": "Hornung",
+      "pick": "Molly Picklum"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Griffin Colapinto"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Carlos Munoz"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Caio Ibelli"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Nat Young"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Tatiana Weston-Webb"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Caroline Marks"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Matt",
+      "lastname": "Marty",
+      "pick": "Tyler Wright"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Jarvis Earle"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Jake Marshall"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Kolohe Andino"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Jackson Baker"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Stephanie Gilmore"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Isabella Nichols"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Michelle",
+      "lastname": "Pauly",
+      "pick": "Tatiana Weston-Webb"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "John Florence"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Italo Ferreira"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Ethan Ewing"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Jarvis Earle"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Connor O’Leary"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Tatiana Weston-Webb"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Molly Picklum"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Ricardo",
+      "lastname": "Tovar",
+      "pick": "Tatiana Weston-Webb"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "John Florence"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Jackson Baker"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Ryan Callinan"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Connor O’Leary"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Callum Robson"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Johanne Defay"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Lakey Peterson"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Ryan",
+      "lastname": "Warner",
+      "pick": "Sophie McCulloch"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Kelly Slater"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Samuel Pupo"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Griffin Colapinto"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Ethan Ewing"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Isabella Nichols"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Macy Callaghan"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Silvana",
+      "lastname": "Pinto",
+      "pick": "Tyler Wright"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Sudheer",
+      "lastname": "Suri",
+      "pick": ""
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "John Florence"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Griffin Colapinto"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Kolohe Andino"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Caio Ibelli"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Matthew Mcgillivray"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Barron Mamiya"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Gabriela Bryan"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Tatiana Weston-Webb"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Ted",
+      "lastname": "Chovanes",
+      "pick": "Courtney Conlogue"
+    },
+    {
+      "picktype": "M1",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Caio Ibelli"
+    },
+    {
+      "picktype": "M2",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Rio Waida"
+    },
+    {
+      "picktype": "M3",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Kanoa Igarashi"
+    },
+    {
+      "picktype": "M4",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Seth Moniz"
+    },
+    {
+      "picktype": "M5",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Jackson Baker"
+    },
+    {
+      "picktype": "M6",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Michael Rodrigues"
+    },
+    {
+      "picktype": "W1",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Lakey Peterson"
+    },
+    {
+      "picktype": "W2",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Courtney Conlogue"
+    },
+    {
+      "picktype": "W3",
+      "event": "05 - MARG",
+      "firstname": "Tyler",
+      "lastname": "Schell",
+      "pick": "Tyler Wright"
+    }
+   ]

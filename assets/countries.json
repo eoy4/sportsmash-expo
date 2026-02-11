@@ -1,0 +1,50 @@
+[
+    {
+      "tricode": "BRA",
+      "name": "Brasil"
+    },
+    {
+      "tricode": "CRC",
+      "name": "Costa Rica"
+    },
+    {
+      "tricode": "FRA",
+      "name": "France"
+    },
+    {
+      "tricode": "HAW",
+      "name": "Hawaii"
+    },
+    {
+      "tricode": "IND",
+      "name": "Indonesia"
+    },
+    {
+      "tricode": "ITA",
+      "name": "Italy"
+    },
+    {
+      "tricode": "JAP",
+      "name": "Japan"
+    },
+    {
+      "tricode": "POR",
+      "name": "Portugal"
+    },
+    {
+      "tricode": "USA",
+      "name": "United States of America"
+    },
+    {
+      "tricode": "ZAF",
+      "name": "South Africa"
+    },
+    {
+      "tricode": "SLV",
+      "name": "El Salvador"
+    },
+    {
+      "tricode": "THT",
+      "name": "Tahiti"
+    }
+   ]

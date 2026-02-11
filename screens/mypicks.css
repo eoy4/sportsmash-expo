@@ -1,0 +1,267 @@
+/* Typography */
+
+.mypicks h1, .mypicks h2, .mypicks h3, .mypicks h4, .mypicks h5, .mypicks h6, .mypicks ul, .mypicks li, .mypicks p, .mypicks a, .mypicks span {
+    font-family: 'GoBold Regular', sans-serif;
+    font-style: italic;
+    text-transform: uppercase;
+    color: var(--sand);
+}
+
+.mypicks a {
+    text-decoration: none;
+}
+
+.mypicks h1 {
+    font-size: calc(1.8rem + 1.5vw);
+}
+
+.mypicks h2 {
+    font-size: calc(1.5rem + .9vw);
+}
+
+.mypicks h3, .mypicks h4, .mypicks h5 {
+    margin: 0;
+}
+
+.mypicks .points {
+    font-family: 'CuteFont', sans-serif;
+    font-style: normal;
+    font-size: min(calc(2rem + 5vw), 6rem);
+    line-height: 1;
+}
+
+.mypicks .color-secondary {
+    color: var(--light-red);
+}
+
+.mypicks sup {
+    font-size: 0.675em;
+    margin-left: 0.1em;
+}
+
+
+/* General stuff */
+
+.mypicks .border {
+    background-color: #141725;
+    border: 7px solid #64384B !important; /* Fucking Bootstrap man */
+    border-radius: 15px;
+}
+
+
+
+/* Layout */
+
+.main-container.mypicks {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    flex: 1;
+    background-color: #3E767C;
+}
+
+/* Header */
+.mypicks .header {
+    background-color: rgba(52, 95, 99, 0.75);
+    color: #FAE3C7;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.mypicks .header-left {
+    justify-content: center;
+    margin-bottom: 0.75rem;
+}
+@media (min-width: 576px) {
+    .mypicks .header-left {
+        justify-content: start;
+        margin-bottom: 0;
+    }
+}
+
+.mypicks .header-right {
+    justify-content: space-between;
+}
+@media (min-width: 576px) {
+    .mypicks .header-right {
+        justify-content: end;
+    }
+}
+
+.mypicks .header h5 {
+    font-size: 0.875rem;
+}
+.mypicks .event-country-flag {
+    width: 40px;
+    margin-right: 0.5rem;
+}
+.mypicks .navbar-logo {
+    background-color: rgba(255,255,255,0.15);
+    border-radius: 0.25rem;
+    margin-right: 1rem;
+}
+.mypicks .header-title {
+    font-size: 1.2em;
+}
+
+
+.mypicks-section {
+    padding: 1.5rem 1rem;
+}
+.mypicks-section .container {
+    width: 100%;
+    max-width: 40rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+.mypicks .main-title {
+    margin-top: 1.5rem;
+}
+.mypicks .section-active {
+    background-color: #3E767C;
+    flex-grow: 1;
+    border-bottom: 7px solid #64384B;
+}
+.mypicks .section-eliminated {
+    background-color: #A91F51;
+}
+
+
+/* Manager Section */
+.mypicks .circle-image-frame {
+    border-radius: 50%;
+}
+
+.mypicks .circle-image-frame img {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+}
+
+
+
+/* Athlete Card */
+
+.mypicks .athlete-image {
+    display: none;
+}
+.mypicks .athlete-image img {
+    max-width: 100%;
+    border-radius: 8px 0 0 8px;
+}
+.mypicks .athlete-info {
+    flex: 1;
+}
+.mypicks .info-section {
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.mypicks .info-section + .info-section {
+    border-top: 7px solid #64384B;
+}
+@media (min-width: 576px) {
+    .mypicks .flex-row .info-section + .info-section {
+        border-top: 0;
+        border-left: 7px solid #64384B;
+    }
+}
+
+.mypicks .pick-country-flag {
+    width: 40px;
+    margin-right: 1rem;
+}
+
+@media (min-width: 420px) {
+    .mypicks .athlete-image {
+        display: block;
+        width: 24vw;
+        min-width: 100px;
+        max-width: 120px;
+        border-right: 7px solid #64384B;
+    }
+}
+
+/* Typography */
+
+.mypicks h1,
+.mypicks h2 {
+    text-align: center;
+}
+.mypicks h2 {
+    margin-bottom: 1rem;
+}
+
+.mypicks h3 {
+    font-size: 1.5rem;
+}
+
+.mypicks h5 {
+    font-size: 1rem;
+}
+
+.side-lines {
+    text-align: center;
+    position: relative;
+    padding: 0 20px;
+  }
+  .side-lines:before, .side-lines:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    border-top: 1px solid #FAE3C7;
+    width: 20%;
+    transform: translateY(-50%);
+  }
+  .side-lines:before {
+    left: 5%;
+  }
+  .side-lines:after {
+    right: 5%;
+  }
+
+.mypicks .side-lines span {
+    display: inline-block;
+    position: relative;
+    z-index: 10;
+    padding: 0 1rem;
+}
+    .mypicks .section-eliminated .side-lines span {
+        background-color: #A91F51;
+    }
+    .mypicks .section-active .side-lines span {
+        background-color: #3E767C;
+    }
+
+.mypicks .gender-links {
+    font-size: 1.2rem;
+    color: #FAE3C7;
+}
+
+.mypicks .gender-links a {
+    display: inline-block;
+    margin: 0 .5rem;
+    text-decoration: none;
+    color: #FAE3C7;
+    opacity: 0.33;
+}
+    .mypicks .gender-links a.active {
+        opacity: 1;
+    }
+
+.mypicks ul.leagues-list {
+    color: #FAE3C7;
+    list-style: none;
+}
+    .mypicks ul.leagues-list li {
+        margin: .75rem 0;
+        font-size: 1.75rem;
+    }
+    .mypicks ul.leagues-list li,
+    .mypicks ul.leagues-list li a {
+        color: #FAE3C7;
+        text-decoration: none;
+    }
